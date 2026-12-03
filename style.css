@@ -1,0 +1,25 @@
+*{
+    marigin:0;
+    padding:0;
+    box-sizing:border-box
+}
+body{
+    
+}
+nav ul{
+    padding: 10px;
+    background-color: rgb(216, 239, 239);
+    display: flex;
+    justify-content: center;
+    border-radius: 10px;
+    gap: 40px;
+}
+nav a{
+    background-color: aqua;
+    padding:;
+    margin:
+    border-radius: 5px;
+}
+nav a:hover{
+    background-color: rgb(80, 170, 230);
+}
